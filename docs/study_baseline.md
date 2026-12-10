@@ -25,6 +25,8 @@ State the surface-habitability assessment and the assessment of possible life se
 
 **Worked scouting choice.** In the three-planet practice case, Taylor chose A. Both A and C are rocky and could have an ocean. C allows surface liquid water across a wider range of plausible conditions. For this choice, two observations detecting oxygen and methane together on A tipped the priority toward investigating A. The gases' origin and the presence of either ocean remain open.
 
+In the matched case, Taylor chose C. A single noisy observation of A fits models both with and without oxygen and methane. With that gas pair unresolved, the wider range of plausible surface conditions compatible with liquid water on C tips the scouting choice. An ocean on C is still unconfirmed.
+
 ## Grading the experiment
 
 Before seeing any model output, prepare a key for each **held-out** science case with the supplied observations, supported inferences, unresolved indicators, credible alternatives and acceptable follow-up conclusions. If reasonable answers differ, specify what evidence would justify each. For a simulated case keep its hidden scenario separate from what an observer can infer. Apply the same four one-point checks to anonymized responses from base Qwen, fine-tuned Qwen and each frontier model:
