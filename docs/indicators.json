@@ -1,0 +1,15 @@
+{
+  "baseline": "Project Lucretius v1",
+  "documentation": "docs/study_baseline.md",
+  "missing_evidence": "Unknown in the supplied evidence",
+  "indicators": {
+    "liquid_water": {"name": "Evidence of liquid water", "group": "habitability"},
+    "surface_conditions": {"name": "Surface temperature and pressure", "group": "habitability"},
+    "starlight": {"name": "Amount of starlight received", "group": "habitability"},
+    "rocky_surface": {"name": "Evidence for a rocky surface", "group": "habitability"},
+    "oxygen_ozone": {"name": "Atmospheric oxygen or ozone", "group": "possible_life"},
+    "disequilibrium": {"name": "Coexisting gases that would react away", "group": "possible_life"},
+    "nitrous_oxide": {"name": "Nitrous oxide (N₂O)", "group": "possible_life"},
+    "dimethyl_sulfide": {"name": "Dimethyl sulfide (DMS)", "group": "possible_life"}
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "HD 209458 b": {
+    "studies": {
+      "Deming2013": {"url": "https://doi.org/10.1088/0004-637X/774/2/95", "finding": "The full Hubble transmission spectrum showed atmospheric water-vapor absorption near 1.4 micrometers."}
+    },
+    "annotations": {
+      "liquid_water": {"status": "unknown", "interpretation": "Water has been identified in the gas phase. Surface liquid water is unresolved.", "sources": ["Deming2013"]},
+      "rocky_surface": {"status": "indirect evidence against", "interpretation": "The giant mass and radius give little support for an exposed rocky surface.", "sources": ["planet_mass", "planet_radius"]}
+    },
+    "question": "An observing log proposes three labels: water vapor detected, surface ocean detected, and evidence of life. Which label is justified for HD 209458 b, and what would you record for the other two?",
+    "answer": "Keep “water vapor detected.” The 1.4-micrometer feature was attributed to water in the atmosphere. Record surface liquid water as unknown: the spectrum samples gas, and a radius of about 15.6 Earth radii and an equilibrium temperature of 1,459 K make a temperate exposed surface a poor working assumption. Record the life indicators as unassessed from this packet. A strong identification of water in one phase does not establish a habitat or biological activity."
+  },
+  "Gliese 12 b": {
+    "studies": {},
+    "annotations": {},
+    "question": "A summary describes Gliese 12 b as roughly Earth-sized, receiving Earth's amount of starlight, and having a temperate ocean. Which claims would you keep or revise using the measurements and their uncertainties?",
+    "answer": "Keep “roughly Earth-sized”: the radius is 0.93 ± 0.06 Earth radii. Revise the starlight claim upward: the quoted range is 1.51–1.75 times Earth's incoming starlight. Leave the ocean unresolved. The 314.6 K value is an equilibrium estimate, and the supplied measurements give neither surface pressure nor actual surface temperature. Zero matching spectrum entries in this archive means we have no spectrum here to assess a possible life signal."
+  },
+  "TRAPPIST-1 e": {
+    "studies": {
+      "Glidden2025": {"url": "https://doi.org/10.3847/2041-8213/adf62e", "finding": "Stellar contamination varied across four transits. Both a bare-rock scenario and a nitrogen-rich atmospheric model fit the observations."}
+    },
+    "annotations": {
+      "surface_conditions": {"status": "unknown", "interpretation": "Even the presence of an atmosphere remains unresolved in this analysis.", "sources": ["Glidden2025", "equilibrium_temperature"]},
+      "nitrous_oxide": {"status": "unknown", "interpretation": "A viable nitrogen-rich atmospheric model does not identify nitrous oxide.", "sources": ["Glidden2025"]}
+    },
+    "question": "Should the nitrogen-rich model in this study be entered as evidence of nitrous oxide, one of our life indicators? What does the alternative model imply for habitability?",
+    "answer": "Leave nitrous oxide (N₂O) unknown. A model with an atmosphere rich in molecular nitrogen (N₂) can fit the data, but those are different molecules, and a bare-rock model also fits. The changing contribution from the star complicates the interpretation. At 0.646 times Earth's incoming starlight, surface conditions still depend on whether there is an atmosphere and how it transports and retains heat. The supplied observations establish neither a liquid surface habitat nor a biological signal."
+  },
+  "LHS 1140 b": {
+    "studies": {
+      "Damiano2024": {"url": "https://doi.org/10.3847/2041-8213/ad5204", "finding": "Strong spectral features expected for the tested hydrogen-rich atmospheres were absent. Models with heavier atmospheres could allow liquid water in some climates."},
+      "Cadieux2024": {"url": "https://arxiv.org/abs/2406.15136", "finding": "Stellar bright regions contributed to the spectrum. Adding a nitrogen-rich atmosphere was preferred over stellar contamination alone at 2.3 sigma."}
+    },
+    "annotations": {
+      "liquid_water": {"status": "conditional model inference", "interpretation": "Some climate scenarios permit an ocean. The phase and location of the planet's water are unconfirmed.", "sources": ["Damiano2024"]},
+      "rocky_surface": {"status": "indirect constraint", "interpretation": "The bulk properties permit a water-rich interior and leave the presence of exposed rock unresolved.", "sources": ["planet_mass", "planet_radius", "Damiano2024"]}
+    },
+    "question": "You are filling in three fields for LHS 1140 b: bulk composition, exposed rocky surface, and liquid water at the surface. What can you infer in each field, and which observation would most improve the habitat assessment?",
+    "answer": "The mass of 5.6 Earth masses and radius of 1.73 Earth radii constrain the average density and allow a water-rich interior. An exposed rocky surface remains unknown. Some climate models allow an ocean, but neither its presence nor its liquid phase was measured. I would look for stronger constraints on the atmosphere and surface conditions, especially pressure and temperature. The tentative atmosphere fit and the contribution from bright regions on the star make a confident habitability or life claim premature."
+  },
+  "K2-18 b": {
+    "studies": {
+      "Madhusudhan2025": {"url": "https://arxiv.org/abs/2504.12267", "finding": "One mid-infrared analysis favored DMS, DMDS, or both at about 3 sigma under its models."},
+      "Luque2025": {"url": "https://arxiv.org/abs/2505.13407", "finding": "A broader analysis found that ethane could fit the same data about as well. Ethane can form through methane photochemistry."}
+    },
+    "annotations": {
+      "dimethyl_sulfide": {"status": "disputed interpretation", "interpretation": "A DMS or DMDS interpretation was proposed. An ethane model fits comparably well and has a plausible abiotic pathway.", "sources": ["Madhusudhan2025", "Luque2025"]}
+    },
+    "question": "Should the eight archive entries and the reported 3-sigma result be treated as eight confirmations of DMS or used to estimate the chance of life on K2-18 b? What result would make the DMS claim more convincing?",
+    "answer": "Eight is the number of spectrum entries indexed for the planet. It gives neither the number of independent DMS tests nor their results. The roughly 3-sigma result refers to a comparison of spectral models, and the proposed carrier could also be DMDS. A separate analysis fit the data with ethane, which can form without biology. I would record DMS as disputed and the biological origin as unresolved. Repeated observations in a band that separates ethane from the sulfur gases would help identify the carrier. No calibrated probability of life follows from these data."
+  }
+}
